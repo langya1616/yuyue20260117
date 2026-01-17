@@ -1,0 +1,6 @@
+page {
+  --gold-primary: #d4af37;
+  --text-primary: #ffffff;
+  --text-secondary: #aaaaaa;
+  --bg-color: #000000;
+}

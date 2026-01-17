@@ -1,0 +1,26 @@
+<!-- success.wxml -->
+<view class="success-container">
+  <view class="icon-box">
+    <!-- 这里可以使用 icon 组件或图片 -->
+    <text class="success-icon">✓</text>
+  </view>
+
+  <text class="success-title">预约成功</text>
+  <text class="success-desc">尊贵的贵宾，您的预订已生效</text>
+
+  <!-- 订单信息摘要 -->
+  <view class="order-summary">
+    <view class="summary-row">
+      <text>时间：</text>
+      <text>2026-01-20 (周二) 19:00</text>
+    </view>
+    <view class="summary-row">
+      <text>包厢：</text>
+      <text>【天字壹号】雅间</text>
+    </view>
+  </view>
+
+  <text class="tip">客服将在 10 分钟内致电与您确认</text>
+
+  <button class="btn-gold" bindtap="goHome">返回首页</button>
+</view>

@@ -1,0 +1,87 @@
+<!-- pages/booking/booking.wxml -->
+<view class="booking-page">
+  <!-- 背景 -->
+  <view class="bg-overlay"></view>
+
+  <!-- 内容卡片 -->
+  <view class="card">
+    <text class="card-title">预约养酒馆</text>
+    <text class="card-desc">请填写以下信息，我们将为您预留雅座</text>
+
+    <!-- 表单列表 -->
+    <view class="form-list">
+
+      <!-- 预约日期 -->
+      <view class="form-item">
+        <text class="item-label">预约日期</text>
+        <picker mode="date" bindchange="onDateChange">
+          <view class="input-box">
+            <text class="input-text">{{formData.date || '请选择预约日期'}}</text>
+            <text class="icon-arrow">›</text>
+          </view>
+        </picker>
+      </view>
+
+      <!-- 用餐时段 -->
+      <view class="form-item">
+        <text class="item-label">用餐时段</text>
+        <picker range="{{timeRanges}}" bindchange="onTimeRangeChange">
+          <view class="input-box">
+            <text class="input-text">{{formData.timeRange || '请选择用餐时段'}}</text>
+            <text class="icon-arrow">›</text>
+          </view>
+        </picker>
+      </view>
+
+      <!-- 预约人 -->
+      <view class="form-item">
+        <text class="item-label">预约人姓名</text>
+        <view class="input-box">
+          <input 
+            class="input-field" 
+            placeholder="请输入姓名" 
+            placeholder-style="color: #B0B0B0"
+            value="{{formData.name}}"
+            bindinput="onNameInput"
+          />
+        </view>
+      </view>
+
+      <!-- 预约电话 -->
+      <view class="form-item">
+        <text class="item-label">联系电话</text>
+        <view class="input-box">
+          <input 
+            class="input-field" 
+            placeholder="请输入手机号" 
+            placeholder-style="color: #B0B0B0"
+            value="{{formData.phone}}"
+            bindinput="onPhoneInput"
+            type="number"
+          />
+        </view>
+      </view>
+
+
+<!-- 备注 -->
+<view class="form-item">
+  <text class="item-label">备注信息</text>
+  <view class="textarea-container">
+    <textarea 
+      class="input-textarea" 
+      placeholder="如：商务横幅、忌口、鲜花布置、包厢要求等" 
+      placeholder-style="color: #B0B0B0; line-height: 1.5;"
+      value="{{formData.remark}}"
+      bindinput="onRemarkInput"
+      auto-height
+    />
+  </view>
+</view>
+
+
+    </view>
+
+    <!-- 提交按钮 -->
+    <button class="submit-btn" bindtap="handleSubmit">确认提交预约</button>
+  </view>
+</view>

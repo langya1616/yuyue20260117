@@ -1,0 +1,31 @@
+<!-- index.wxml -->
+<view class="container">
+  <!-- 背景层 -->
+  <view class="bg-layer">
+    <image class="bg-image" src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80" mode="aspectFill"></image>
+    <view class="bg-overlay"></view>
+  </view>
+
+  <!-- 内容层 -->
+  <view class="content-wrapper">
+    <view class="header-section">
+      <text class="brand-cn">养酒馆</text>
+      <text class="brand-en">YANG JIU GUAN</text>
+      <view class="divider-line"></view>
+      <text class="slogan">尊享商务私宴 · 品味岁月陈香</text>
+    </view>
+
+    <view class="action-section">
+      <button class="btn-reserve" bindtap="goToBooking">
+        <text>立即预约</text>
+        <text class="btn-icon">→</text>
+      </button>
+      <text class="info-text">每日仅限 3 席 · 敬请提前预订</text>
+    </view>
+  </view>
+
+  <!-- 底部版权 -->
+  <view class="footer">
+    <text>© 2026 养酒馆 · The Private Lounge</text>
+  </view>
+</view>

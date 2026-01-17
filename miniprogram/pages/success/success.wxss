@@ -1,0 +1,68 @@
+/* success.wxss */
+.success-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.icon-box {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background-color: var(--gold-primary); /* 使用全局定义的主色 */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.success-icon {
+  font-size: 40px;
+  color: #000;
+  font-weight: bold;
+}
+
+.success-title {
+  font-size: 24px;
+  color: var(--gold-primary);
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.success-desc {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin-bottom: 30px;
+}
+
+.order-summary {
+  width: 100%;
+  background-color: #1a1a1a;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+  text-align: left;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  color: var(--text-primary);
+  font-size: 14px;
+}
+
+.tip {
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.btn-gold {
+  width: 100%;
+  background-color: var(--gold-primary);
+  color: #000;
+  font-weight: bold;
+}

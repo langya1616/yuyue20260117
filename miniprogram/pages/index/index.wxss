@@ -1,0 +1,187 @@
+/* index.wxss */
+page {
+  height: 100%;
+  background-color: #000;
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica,
+    Segoe UI, Arial, Roboto, 'PingFang SC', 'miui', 'Hiragino Sans GB', 'Microsoft Yahei',
+    sans-serif;
+}
+
+.container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* ================= 背景层 ================= */
+.bg-layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+.bg-image {
+  width: 100%;
+  height: 100%;
+  transform: scale(1.1); /* 微微放大，营造沉浸感 */
+  filter: blur(2px); /* 轻微模糊背景 */
+}
+
+.bg-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.3) 0%,
+    rgba(0, 0, 0, 0.7) 50%,
+    rgba(0, 0, 0, 0.95) 100%
+  );
+}
+
+/* ================= 内容层 ================= */
+.content-wrapper {
+  position: relative;
+  z-index: 10;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 0 40rpx;
+  margin-top: -100rpx; /* 视觉中心上移 */
+}
+
+/* 头部品牌区 */
+.header-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 120rpx;
+  animation: fadeInDown 1s ease-out;
+}
+
+.brand-en {
+  font-size: 24rpx;
+  letter-spacing: 12rpx;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 20rpx;
+  text-transform: uppercase;
+}
+
+.brand-cn {
+  font-size: 80rpx;
+  font-weight: 500;
+  color: #d4af37; /* 土豪金 */
+  letter-spacing: 20rpx;
+  margin-left: 20rpx;
+  text-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+}
+
+.divider-line {
+  width: 60rpx;
+  height: 4rpx;
+  background-color: var(--gold-primary);
+  margin: 40rpx 0;
+}
+
+.slogan {
+  font-size: 32rpx;
+  color: #d4af37;
+  letter-spacing: 4rpx;
+  font-weight: 300;
+}
+
+/* 按钮区 */
+.action-section {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: fadeInUp 1s ease-out 0.3s backwards;
+}
+
+.btn-reserve {
+  width: 100%;
+  height: 100rpx;
+  background: linear-gradient(135deg, #e6c670 0%, #d4af37 100%);
+  border-radius: 4rpx; /* 微圆角，更显商务硬朗 */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3);
+  transition: all 0.3s ease;
+  padding: 0;
+  margin-bottom: 30rpx;
+}
+
+.btn-reserve text {
+  color: #1a1a1a;
+  font-size: 36rpx;
+  font-weight: 600;
+  letter-spacing: 4rpx;
+}
+
+.btn-icon {
+  margin-left: 20rpx;
+  font-weight: 300;
+}
+
+.btn-reserve:active {
+  transform: scale(0.98);
+  box-shadow: 0 5px 15px rgba(212, 175, 55, 0.2);
+}
+
+.info-text {
+  font-size: 24rpx;
+  color: rgba(255, 255, 255, 0.4);
+  letter-spacing: 2rpx;
+}
+
+/* ================= 底部 ================= */
+.footer {
+  position: relative;
+  z-index: 10;
+  padding-bottom: 60rpx; /* 适配 iPhone X 底部 */
+  text-align: center;
+}
+
+.footer text {
+  font-size: 20rpx;
+  color: rgba(255, 255, 255, 0.2);
+  letter-spacing: 2rpx;
+  text-transform: uppercase;
+}
+
+/* ================= 动画关键帧 ================= */
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-40rpx);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40rpx);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

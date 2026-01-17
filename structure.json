@@ -1,0 +1,107 @@
+{
+    "name": "miniprogram",
+    "type": "directory",
+    "children": [
+      {
+        "name": "pages",
+        "type": "directory",
+        "children": [
+          {
+            "name": "index",
+            "type": "directory",
+            "children": [
+              { "name": "index.js", "type": "file" },
+              { "name": "index.json", "type": "file" },
+              { "name": "index.wxml", "type": "file" },
+              { "name": "index.wxss", "type": "file" }
+            ]
+          },
+          {
+            "name": "booking",
+            "type": "directory",
+            "children": [
+              { "name": "booking.js", "type": "file" },
+              { "name": "booking.json", "type": "file" },
+              { "name": "booking.wxml", "type": "file" },
+              { "name": "booking.wxss", "type": "file" }
+            ]
+          },
+          {
+            "name": "success",
+            "type": "directory",
+            "children": [
+              { "name": "success.js", "type": "file" },
+              { "name": "success.json", "type": "file" },
+              { "name": "success.wxml", "type": "file" },
+              { "name": "success.wxss", "type": "file" }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "components",
+        "type": "directory",
+        "children": [
+          {
+            "name": "gold-button",
+            "type": "directory",
+            "children": [
+              { "name": "gold-button.js", "type": "file" },
+              { "name": "gold-button.json", "type": "file" },
+              { "name": "gold-button.wxml", "type": "file" },
+              { "name": "gold-button.wxss", "type": "file" }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "styles",
+        "type": "directory",
+        "children": [
+          { "name": "common.wxss", "type": "file" },
+          { "name": "theme.wxss", "type": "file" },
+          {
+            "name": "iconfont",
+            "type": "directory",
+            "children": [
+              { "name": "iconfont.wxss", "type": "file" }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "utils",
+        "type": "directory",
+        "children": [
+          { "name": "util.js", "type": "file" },
+          { "name": "api.js", "type": "file" }
+        ]
+      },
+      {
+        "name": "images",
+        "type": "directory",
+        "children": [
+          {
+            "name": "avatar",
+            "type": "directory",
+            "children": []
+          },
+          {
+            "name": "banner",
+            "type": "directory",
+            "children": []
+          },
+          {
+            "name": "icon",
+            "type": "directory",
+            "children": []
+          }
+        ]
+      },
+      { "name": "app.js", "type": "file" },
+      { "name": "app.json", "type": "file" },
+      { "name": "app.wxss", "type": "file" },
+      { "name": "project.config.json", "type": "file" },
+      { "name": "sitemap.json", "type": "file" }
+    ]
+  }
